@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Converter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Parkinsans:wght@300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Press+Start+2P&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- <link rel="icon" type="image/x-icon" href="favicon.ico"> -->
+</head>
+
+<body>
+    <div class="bigContainer">
+        <div class="blocks">
+            <h1 class="myH1">Temperature Conversion:</h1>
+            <div class="myForm">
+                <input placeholder="Enter a value" type="number" id="myInput"><br>
+
+                <div class="myContainer">
+                    <div>
+                        <span class="misc">From:</span><br>
+                        <input type="radio" id="b1Celsius" name="b1">
+                        <label for="b1Celsius">Celsius</label><br>
+
+                        <input type="radio" id="b1Fahrenheit" name="b1">
+                        <label for="b1Fahrenheit">Fahrenheit</label><br>
+
+                        <input type="radio" id="b1Kelvin" name="b1">
+                        <label for="b1Kelvin">Kelvin</label><br>
+                    </div>
+
+                    <div>
+                        <span class="misc">To:</span><br>
+                        <input type="radio" id="b2Celsius" name="b2">
+                        <label for="b2Celsius">Celsius</label><br>
+
+                        <input type="radio" id="b2Fahrenheit" name="b2">
+                        <label for="b2Fahrenheit">Fahrenheit</label><br>
+
+                        <input type="radio" id="b2Kelvin" name="b2">
+                        <label for="b2Kelvin">Kelvin</label><br>
+                    </div>
+                </div>
+                <button id="mySubmit" onclick="tempConversion()">Convert</button><br>
+                <label id="myResult">Select a Unit</label>
+            </div>
+        </div>
+
+        <div class="blocks">
+            <h1 class="myH1">Height & Weight Conversion:</h1>
+            <div class="myForm">
+                <input placeholder="Enter a value" type="number" id="whInput"><br><br>
+
+                <div class="myContainer">
+                    <div>
+                        <span class="misc">Height:</span><br>
+                        <input type="radio" id="toCm" name="b1">
+                        <label for="toCm">Feet & Inches to Cm</label><br>
+
+                        <input type="radio" id="toIn" name="b1">
+                        <label for="toIn">Cm to Feet & Inches</label><br>
+                    </div>
+
+                    <div>
+                        <span class="misc">Weight:</span><br>
+                        <input type="radio" id="toKg" name="b1">
+                        <label for="toKg">Lbs to Kilograms</label><br>
+
+                        <input type="radio" id="toLbs" name="b1">
+                        <label for="toLbs">Kilograms to Lbs</label><br>
+                    </div>
+                </div>
+                <button id="whSubmit" onclick="whConversion()">Convert</button><br>
+                <label id="whDisplay">Select a Unit</label>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
